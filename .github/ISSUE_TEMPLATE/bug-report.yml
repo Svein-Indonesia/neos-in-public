@@ -1,0 +1,52 @@
+name: "Laporkan masalah / Bug report"
+description: "Laporkan bug, crash, atau masalah kompatibilitas / Report a bug, crash, or compatibility problem"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Laporan ini publik. Jangan sertakan email, kata sandi, kunci lisensi, token, data klien, atau berkas proyek rahasia.
+        This report is public. Do not include personal data, credentials, tokens or confidential project files.
+        Untuk bantuan privat / For private help: https://neos.sveindonesia.com/contact
+  - type: dropdown
+    id: product
+    attributes:
+      label: "Produk / Product"
+      options:
+        - NEOS
+        - NEOS Stage
+        - Stage Add-on
+        - Website & Account
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versi produk / Product version"
+      description: "Jika diketahui / If known"
+  - type: input
+    id: environment
+    attributes:
+      label: "Lingkungan / Environment"
+      description: "OS, versi Blender atau browser jika relevan / OS, Blender version or browser if relevant"
+  - type: textarea
+    id: description
+    attributes:
+      label: "Masalah dan hasil yang diharapkan / Problem and expected behavior"
+      description: "Apa yang terjadi dan apa yang seharusnya terjadi?"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Langkah reproduksi / Steps to reproduce"
+      description: "Jelaskan langkah atau kondisi untuk mengulang masalah."
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "Privasi / Privacy"
+      options:
+        - label: "Saya memahami laporan ini publik dan tidak menyertakan informasi sensitif. / I understand this report is public and contains no sensitive information."
+          required: true

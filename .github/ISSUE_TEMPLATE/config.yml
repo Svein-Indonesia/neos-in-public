@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Bantuan privat / Private support"
+    url: https://neos.sveindonesia.com/contact
+    about: "Akun, pembayaran, lisensi, keamanan, atau informasi sensitif / Account, billing, licensing, security or sensitive information"
+  - name: "Dokumentasi / Documentation"
+    url: https://neos.sveindonesia.com/docs
+    about: "Panduan penggunaan NEOS / NEOS user guides"

@@ -1,0 +1,39 @@
+name: "Usulan fitur / Feature request"
+description: "Usulkan peningkatan produk / Suggest a product improvement"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Laporan ini publik / This report is public. Jangan sertakan informasi pribadi atau rahasia / Do not include private or confidential information.
+  - type: dropdown
+    id: product
+    attributes:
+      label: "Produk / Product"
+      options:
+        - NEOS
+        - NEOS Stage
+        - Stage Add-on
+        - Website & Account
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Kebutuhan / Problem to solve"
+      description: "Jelaskan alur kerja atau kebutuhan yang belum terpenuhi."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Usulan / Proposed improvement"
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "Privasi / Privacy"
+      options:
+        - label: "Saya memahami laporan ini publik dan tidak menyertakan informasi sensitif. / I understand this report is public and contains no sensitive information."
+          required: true
